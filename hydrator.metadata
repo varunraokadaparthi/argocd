@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/varunraokadaparthi/argocd.git",
-  "drySha": "31c952f9407b6413a6265c39e24257586512e2de",
+  "drySha": "5b7aadf772ad09ac0e36a42d80af29f18bf79248",
   "author": "vkadapar <vkadapar@redhat.com>",
-  "date": "2026-12-10T18:29:48Z",
-  "subject": "SDCICD-2028: whoami change 7",
+  "date": "2026-12-10T18:38:47Z",
+  "subject": "SDCICD-2028: whoami change 8",
   "targetBranch": "sdcicd-2028/environment/int-next"
 }
