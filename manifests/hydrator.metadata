@@ -1,6 +1,6 @@
 {
   "repoURL": "https://github.com/varunraokadaparthi/argocd.git",
-  "drySha": "5b7aadf772ad09ac0e36a42d80af29f18bf79248",
+  "drySha": "62aba0b4b61ebcf977851b6336219a12075002d6",
   "commands": [
     "kustomize build ./apps/whoami/overlays/int"
   ],
