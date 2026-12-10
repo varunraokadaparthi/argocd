@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/varunraokadaparthi/argocd.git",
-  "drySha": "5b7aadf772ad09ac0e36a42d80af29f18bf79248",
+  "drySha": "62aba0b4b61ebcf977851b6336219a12075002d6",
   "author": "vkadapar <vkadapar@redhat.com>",
-  "date": "2026-12-10T18:38:47Z",
-  "subject": "SDCICD-2028: whoami change 8",
+  "date": "2026-12-10T18:45:42Z",
+  "subject": "SDCICD-2028: change 9 with broken int image",
   "targetBranch": "sdcicd-2028/environment/stage-next"
 }
