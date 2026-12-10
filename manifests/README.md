@@ -5,6 +5,6 @@ To hydrate the manifests in this repository, run the following commands:
 ```shell
 git clone https://github.com/varunraokadaparthi/argocd.git
 # cd into the cloned directory
-git checkout e958b32337c0953c2025c47f7461c7f4662f706a
+git checkout e8093e9a9914a79a27d275f6f77c76df6faae2ab
 kustomize build ./apps/whoami/overlays/stage
 ```
