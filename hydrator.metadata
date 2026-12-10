@@ -1,8 +1,8 @@
 {
   "repoURL": "https://github.com/varunraokadaparthi/argocd.git",
-  "drySha": "62aba0b4b61ebcf977851b6336219a12075002d6",
+  "drySha": "d64903729eec22e003c5508286597cf5be7bfb00",
   "author": "vkadapar <vkadapar@redhat.com>",
-  "date": "2026-12-10T18:45:42Z",
-  "subject": "SDCICD-2028: change 9 with broken int image",
+  "date": "2026-12-10T18:56:10Z",
+  "subject": "SDCICD-2028: restore int image",
   "targetBranch": "sdcicd-2028/environment/int-next"
 }
